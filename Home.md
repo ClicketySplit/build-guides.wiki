@@ -1,7 +1,7 @@
 ![Leeloo](https://github.com/ClicketySplit/build-guides/blob/main/leeloo/images/gallery/Leeloo-v2-ZMK.jpg)
 
 # Build Guide
-Leeloo is available in two different form factors and may be configured in many ways.  Within this repository, you'll find a base build guide, which will take you through the common process and steps to build Leeloo and Leeloo-Micro.
+Leeloo is available in two different form factors and may be configured in many ways.  Within this Wiki, you'll find a base build guide, which will take you through the common process and steps to build Leeloo and Leeloo-Micro.
 
 Leeloo v2.1 and Leeloo-Micro v1.1 have been revised to be more consistent with each other.  Albeit, their circuitry and components have changed, their shape and dimensions have not.
 
