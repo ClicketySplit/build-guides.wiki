@@ -23,8 +23,8 @@ Part of your safety is ensuring a clean workspace.  To borrow a phrase from the 
 Before you begin, there are a variety of tools, materials, and safety equipment that I would recommend.  There are some optional items that may help along the way, but are not required.
 
 ### Tools and Materials
-* Soldering Iron, 280℃ – 315℃
-* 60/40 Solder, 0.03” Rosin Core
+* Soldering Iron, 280℃ – 325℃
+* 60/40 Solder, 0.3mm Rosin Core
 * Soldering Tips (fine, or small)
 * Brass Wire Sponge or Wet Sponge for Cleaning.
 * Desoldering Pump
