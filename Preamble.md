@@ -42,4 +42,4 @@ Before you begin, there are a variety of tools, materials, and safety equipment 
 * Cotton Swabs
 * Multimeter
 
-‡ India Pale Ale while you build; Isopropyl Alcohol while cleaning rosin after each soldered position.
+‡ India Pale Ale while you build; Isopropyl Alcohol while cleaning rosin off of soldered locations.
