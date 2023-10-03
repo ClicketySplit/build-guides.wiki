@@ -1,6 +1,9 @@
-Leeloo is a 4x6x5m split keyboard, and Leeloo-Micro is a 3x5x5m split keyboard designed and built from the ground up.  Leeloo’s design was inspired by the popular split keyboards Lily58, and Corne; however, their design was based on a study of many individuals from application developers, technical writers, friends, and family.  To learn more about the origins of Leeloo, please read the blog post [Leeloo | The Series’ Genesis](https://clicketysplit.ca/blogs/news/leeloo-the-series-genesis).
+The Leeloo series was inspired by the popular split keyboards Lily58, Corne, and Sweep; however, their design was based on a study of many individuals from application developers, technical writers, business analysts, friends, and family.  To learn more about the origins of Leeloo, please read the blog post [Leeloo | The Series’ Genesis](https://clicketysplit.ca/blogs/news/leeloo-the-series-genesis).
 
-This guide has been written and organized based on my own experience.  I’ve been fortunate to have built boards like the Kyria, Sofle, Lily58, Corne, and Sweep.  Leeloo is no different.  There’s a natural progression you’ll realize if you’ve built similar keyboards, or have flipped through the various build guides of the aforementioned keyboards.
+Leeloo is a 4x6x5m split keyboard (Choc version at the moment, with the MX version going to production soon), and Leeloo-Micro is a 3x5x5m split keyboard designed and built from the ground up.  I have had a few individuals ask, "where did the name Leeloo come from?"  It was inspired by the movie The Fifth Element.  Leeloo, the character, being the 5th element; and, Leeloo and Leeloo-Micro having 5 thumb switches, or 5 switches within the modifiers row.
+
+## About This Guide
+This guide has been written and organized based on my own experience.  I’ve been fortunate to have built boards like the Kyria, Sofle, Lily58, Corne, and Sweep.  The Leeloo series is no different.  There’s a natural progression you’ll realize if you’ve built similar keyboards, or have flipped through the various build guides of the aforementioned keyboards.
 
 There are certain steps which help the build experience flow a little better, but as my Mom used to say, “there are hundreds of ways to peel an orange, what’s important is that you get to the fruit…enjoy it!”
 
