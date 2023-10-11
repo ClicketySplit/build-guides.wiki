@@ -27,8 +27,8 @@ Generally speaking, building Leeloo and Leeloo-Micro will be similar:
     * QMK | Leeloo Only
 * Flashing the MCU
 * Cleaning the Shields
-* RGB LEDs†
 * Diodes
+* RGB LEDs†
 * Hot Swaps
 * MOSFETs and Resistors or Solderable Bypass Jumper
 * MCU SIPs
